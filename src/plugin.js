@@ -11,10 +11,10 @@ import { loadPartialConfigAsync, transformAsync } from '@babel/core';
  * @typedef {object} BabelPluginOptions
  * @property {Plugin['apply']} [apply] Limits the plugin to `serve` or `build`.
  * @property {Plugin['enforce']} [enforce] Plugin ordering. Defaults to `pre`.
- * @property {InputOptions} [babelConfig] Babel options. Babel config files are also honored.
- * @property {Pattern} [include] Module ids to transform. Defaults to JS/JSX files.
- * @property {Pattern} [exclude] Module ids to skip. Takes priority over `include`.
- * @property {boolean} [optimizeOnSSR] Also transform dependencies optimized for SSR.
+ * @property {InputOptions | undefined} [babelConfig] Babel options. Babel config files are also honored.
+ * @property {Pattern | undefined} [include] Module ids to transform. Defaults to JS/JSX files.
+ * @property {Pattern | undefined} [exclude] Module ids to skip. Takes priority over `include`.
+ * @property {boolean | undefined} [optimizeOnSSR] Also transform dependencies optimized for SSR.
  */
 
 export const DEFAULT_INCLUDE = /\.[cm]?jsx?$/;
